@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What's For Dinner</title>
+    <link rel="stylesheet" href="./style.css/style.css" />
+    <link rel="stylesheet" href="./style.css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./style.css/all.min.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-white">
+      <div class="container">
+        <div class="d-flex justify-content-center align-items-center gap-3">
+          <div class="naav-icon">
+            <i
+              class="fa-solid fa-xl fa-utensils"
+              style="color: rgb(255, 255, 255)"
+            ></i>
+          </div>
+          <div>
+            <h4 class="mb-0 fw-bold">What's For Dinner</h4>
+            <p class="p-0">Your daily meal inspiration</p>
+          </div>
+        </div>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse m-0 p-0"
+          id="navbarSupportedContent"
+        >
+          <div
+            class="icons d-flex gap-3 ms-auto justify-content-center align-items-center"
+          >
+            <a class="text-decoration-none" href="#">
+              <i class="fa-solid fa-xl fa-bookmark" style="color: #4a5565"></i
+            ></a>
+            <a class="text-decoration-none" href="#">
+              <i
+                class="fa-solid fa-xl fa-clock-rotate-left"
+                style="color: #4a5565"
+              ></i
+            ></a>
+            <a class="text-decoration-none" href="#"
+              ><i class="fa-solid fa-xl fa-gear" style="color: #4a5565"></i
+            ></a>
+            <a class="text-decoration-none" href="#"
+              ><img src="./img/imgi_1_avatar-4.jpg" alt=""
+            /></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="container text-center mt-4">
+      <div class="d-flex mt-5">
+        <div id="main-img" class="img position-relative">
+          <img src="img/imgi_2_photo-1547592166-23ac45744acd.avif" alt="" />
+          <div class="img-poisi position-absolute my-auto bg-white">
+            <h5>
+              <i class="fa-solid fa-star" style="color: rgb(255, 212, 59)"></i
+              >4.7 (412 reviews)
+            </h5>
+          </div>
+          <div
+            class="ppp bg-white d-flex position-absolute translate-middle  start-50 justify-content-between gap-4 p-3 rounded-4 w-75 m-auto"
+          >
+            <div class="cardd">
+              <i class="fa-solid fa-xl fa-clock" style="color: #FF6900;"></i>
+              <p>Prep Time</p>
+              <h5>15 min</h5>
+            </div>
+            <div class="cardd">
+              <i class="fa-solid fa-xl fa-fire-burner" style="color:#FB2C36;"></i>
+              <p>Cook Time</p>
+              <h5>240 min</h5>
+            </div>
+            <div class="cardd">
+              <i class="fa-solid fa-xl fa-users" style="color: #2B7FFF;"></i>
+              <p>Servings</p>
+              <h5 class="">4 people</h5>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white w-auto p-4">
+          <div class="text text-start d-flex gap-4 mb-2 mt-4">
+            <p>Intermediate</p>
+            <p>Mediterranean</p>
+          </div>
+          <div
+            class="caption text-start justify-content-between align-items-center d-flex"
+          >
+            <div>
+              <h2 id="main-title">Greek Moussaka</h2>
+              <p id="main-desc">Traditional layered eggplant casserole with lamb</p>
+            </div>
+
+            <div class="caption-icon d-flex gap-2">
+              <a class="text-decoration-none" href="#">
+                <i class="fa-solid fa-xl fa-bookmark" style="color: #f54900"></i
+              ></a>
+              <a class="text-decoration-none" href="#">
+                <i
+                  class="fa-solid fa-xl fa-share-nodes"
+                  style="color: #f54900"
+                ></i
+              ></a>
+            </div>
+          </div>
+          <div
+            class="ex-time text-start mt-3 d-flex gap-2 align-items-center mb-4"
+          >
+            <div class="align-items-center">
+              <i
+                class="fa-solid fa-xl fa-triangle-exclamation"
+                style="color: #fb2c36"
+              ></i>
+            </div>
+            <div>
+              <h4>Extended Preparation Time</h4>
+              <span class="w-100">
+                This recipe requires more than 45 minutes to prepare. Plan
+                accordingly!
+              </span>
+            </div>
+          </div>
+          <div class="nav nav-tabs bg-white" id="nav-tab" role="tablist">
+            <button
+              class="nav-link active"
+              id="nav-home-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#nav-home"
+              type="button"
+              role="tab"
+              aria-controls="nav-home"
+              aria-selected="true"
+            >
+              <i class="fa-solid fa-list-check" style="color: #6a7282"></i>
+              Ingredients
+            </button>
+            <button
+              class="nav-link"
+              id="nav-profile-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#nav-profile"
+              type="button"
+              role="tab"
+              aria-controls="nav-profile"
+              aria-selected="false"
+            >
+              <i class="fa-solid fa-book-open" style="color: #6a7282"></i>
+              Instructions
+            </button>
+            <button
+              class="nav-link"
+              id="nav-contact-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#nav-contact"
+              type="button"
+              role="tab"
+              aria-controls="nav-contact"
+              aria-selected="false"
+            >
+              <i class="fa-solid fa-chart-pie" style="color: #6a7282"></i>
+              Nutrition
+            </button>
+            <button
+              class="nav-link"
+              id="nav-disabled-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#nav-disabled"
+              type="button"
+              role="tab"
+              aria-controls="nav-disabled"
+              aria-selected="false"
+            >
+              <i class="fa-solid fa-lightbulb" style="color: #6a7282"></i>
+              Chef's Tips
+            </button>
+          </div>
+
+          <div class="tab-content" id="nav-tabContent">
+            <div
+              class="tab-pane fade show active"
+              id="nav-home"
+              role="tabpanel"
+              aria-labelledby="nav-home-tab"
+              tabindex="0"
+            >
+              <div class="caption mt-3">
+                <div class="d-flex gap-2">
+                  <p>1</p>
+                  <span>1kg pork shoulder </span>
+                </div>
+                <div class="d-flex gap-2">
+                  <p>2</p>
+                  <span>1 cup BBQ sauce </span>
+                </div>
+                <div class="d-flex gap-2">
+                  <p>3</p>
+                  <span>1/2 cup apple cider vinegar </span>
+                </div>
+                <div class="d-flex gap-2">
+                  <p>4</p>
+                  <span>2 tablespoons brown sugar </span>
+                </div>
+                <div class="d-flex gap-2">
+                  <p>5</p>
+                  <span>1 tablespoon paprika </span>
+                </div>
+                <div class="d-flex gap-2">
+                  <p>6</p>
+                  <span>1 tablespoon garlic powder </span>
+                </div>
+                <div class="d-flex gap-2">
+                  <p>7</p>
+                  <span>Burger buns </span>
+                </div>
+                <div class="d-flex gap-2">
+                  <p>8</p>
+                  <span>Coleslaw for serving </span>
+                </div>
+              </div>
+            </div>
+            <div
+              class="tab-pane fade"
+              id="nav-profile"
+              role="tabpanel"
+              aria-labelledby="nav-profile-tab"
+              tabindex="0"
+            >
+              <div class="caption-two mt-3 d-flex flex-column gap-3">
+                <div class="d-flex align-items-center text-start gap-2">
+                  <p>1</p>
+                  <span class=""
+                    >Mix paprika, garlic powder, brown sugar, salt and pepper.
+                    Rub all over pork shoulder.
+                  </span>
+                </div>
+                <div class="d-flex align-items-center text-start gap-2">
+                  <p>2</p>
+                  <span class="align-items-center justify-content-center"
+                    >Place pork in slow cooker with apple cider vinegar and 1/2
+                    cup water.
+                  </span>
+                </div>
+                <div class="d-flex align-items-center text-start gap-2">
+                  <p>3</p>
+                  <span class=""
+                    >1Cook on low for 8 hours or high for 4 hours until meat is
+                    very tender.
+                  </span>
+                </div>
+                <div class="d-flex align-items-center text-start gap-2">
+                  <p>4</p>
+                  <span class=""
+                    >Remove pork and shred with two forks. Discard excess fat.
+                  </span>
+                </div>
+                <div class="d-flex align-items-center text-start gap-2">
+                  <p>5</p>
+                  <span class=""
+                    >Return shredded pork to slow cooker, mix with BBQ sauce.
+                  </span>
+                </div>
+                <div class="d-flex align-items-center text-start gap-2">
+                  <p>6</p>
+                  <span class=""
+                    >Serve on toasted buns with coleslaw on top.
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div
+              class="tab-pane fade"
+              id="nav-contact"
+              role="tabpanel"
+              aria-labelledby="nav-contact-tab"
+              tabindex="0"
+            >
+              <div>
+                <div class="row">
+                  <div class="col">
+                    <div class="card-1 mt-3">
+                      <div class="d-flex justify-content-between">
+                        <div class="d-flex gap-2">
+                          <span
+                            ><i
+                              class="fa-solid fa-fire"
+                              style="color: #f8763a"
+                            ></i
+                          ></span>
+                          <p class="my-auto">Calories</p>
+                        </div>
+
+                        <div class="my-auto"><h4>620 kcal</h4></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col">
+                    <div class="card-2 mt-3">
+                      <div class="d-flex justify-content-between">
+                        <div class="d-flex gap-2">
+                          <span>
+                            <i
+                              class="fa-solid fa-dumbbell"
+                              style="color: #155dfc"
+                            ></i
+                          ></span>
+                          <p class="my-auto">Protein</p>
+                        </div>
+
+                        <div class="my-auto"><h4>48g</h4></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col">
+                    <div class="card-3 mt-3">
+                      <div class="d-flex justify-content-between">
+                        <div class="d-flex gap-2">
+                          <span>
+                            <i
+                              class="fa-solid fa-wheat-awn"
+                              style="color: #d08700"
+                            ></i>
+                          </span>
+                          <p class="my-auto">Carbohydrates</p>
+                        </div>
+
+                        <div class="my-auto"><h4>52g</h4></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col">
+                    <div class="card-4 mt-3">
+                      <div class="d-flex justify-content-between">
+                        <div class="d-flex gap-2">
+                          <span>
+                            <i
+                              class="fa-solid fa-droplet"
+                              style="color: #e7000b"
+                            ></i
+                          ></span>
+                          <p class="my-auto">Fat</p>
+                        </div>
+
+                        <div class="my-auto"><h4>22g</h4></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col">
+                    <div class="card-5 mt-3">
+                      <div class="d-flex justify-content-between">
+                        <div class="d-flex gap-2">
+                          <span>
+                            <i
+                              class="fa-solid fa-seedling"
+                              style="color: #00a63e"
+                            ></i
+                          ></span>
+                          <p class="my-auto">Fiber</p>
+                        </div>
+
+                        <div class="my-auto"><h4>3g</h4></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col">
+                    <div class="card-6 mt-3">
+                      <div class="d-flex justify-content-between">
+                        <div class="d-flex gap-2">
+                          <span>
+                            <i
+                              class="fa-solid fa-cube"
+                              style="color: #e60076"
+                            ></i
+                          ></span>
+                          <p class="my-auto">Sodium</p>
+                        </div>
+
+                        <div class="my-auto"><h4>1180mg</h4></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="tab-pane fade"
+              id="nav-disabled"
+              role="tabpanel"
+              aria-labelledby="nav-disabled-tab"
+              tabindex="0"
+            >
+              <div class="tips">
+                <div
+                  class="tips-1 text-start mt-3 d-flex gap-2 align-items-center mb-4"
+                >
+                  <div class="align-items-center">
+                    <i
+                      class="fa-solid fa-check"
+                      style="color: rgb(255, 255, 255)"
+                    ></i>
+                  </div>
+                  <div>
+                    <h6 class="my-auto">
+                      Use pork shoulder for best results - it stays moist
+                    </h6>
+                  </div>
+                </div>
+                <div
+                  class="tips-1 text-start mt-3 d-flex gap-2 align-items-center mb-4"
+                >
+                  <div class="align-items-center">
+                    <i
+                      class="fa-solid fa-check"
+                      style="color: rgb(255, 255, 255)"
+                    ></i>
+                  </div>
+                  <div>
+                    <h6 class="my-auto">
+                      Leftovers freeze well for up to 3 months
+                    </h6>
+                  </div>
+                </div>
+                <div
+                  class="tips-1 text-start mt-3 d-flex gap-2 align-items-center mb-4"
+                >
+                  <div class="align-items-center">
+                    <i
+                      class="fa-solid fa-check"
+                      style="color: rgb(255, 255, 255)"
+                    ></i>
+                  </div>
+                  <div>
+                    <h6 class="my-auto">
+                      Make your own BBQ sauce for better flavor
+                    </h6>
+                  </div>
+                </div>
+                <div
+                  class="tips-1 text-start mt-3 d-flex gap-2 align-items-center mb-4"
+                >
+                  <div class="align-items-center">
+                    <i
+                      class="fa-solid fa-check"
+                      style="color: rgb(255, 255, 255)"
+                    ></i>
+                  </div>
+                  <div>
+                    <h6 class="my-auto">
+                      Let pork rest before shredding for juicier meat
+                    </h6>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="border mt-3"></div>
+          <div class="nav-btn mt-3 text-start"><button onclick="changeRecipe()" type="button" class="btn btn-secondary btn-lg"><i class="fa-solid fa-rotate" style="color: rgb(255, 255, 255);"></i>  Try Another Recipe
+</button>
+</div>
+        </div>
+      </div>
+    </div>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
